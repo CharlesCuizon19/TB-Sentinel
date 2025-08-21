@@ -9,12 +9,9 @@ export default function LoginForm() {
   const navigate = useNavigate(); // Initialize useNavigate
 
   const handleLogin = () => {
-    // Basic placeholder for login logic - replace with actual authentication
     if (username && password) {
-      // Redirect to dashboard on successful login
       navigate("/dashboard");
     }
-    // You can add error handling or validation here
   };
 
   return (
@@ -115,7 +112,7 @@ export default function LoginForm() {
         </div>
         <button
           onClick={handleLogin}
-          className="bg-[#10367D] font-semibold text-xl text-white py-2 px-16 rounded-xl"
+          className="bg-[#10367D] font-semibold text-xl text-white py-2 px-16 rounded-xl hover:bg-white hover:text-[#10367D] transition-colors duration-300"
         >
           LOGIN
         </button>
